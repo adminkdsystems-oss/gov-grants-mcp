@@ -1,0 +1,46 @@
+{
+  "actorSpecification": 1,
+  "fields": {
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "type": "object",
+    "properties": {
+      "opportunityId": { "type": "string", "title": "Opportunity ID" },
+      "opportunityNumber": { "type": "string", "title": "Opportunity Number" },
+      "title": { "type": "string", "title": "Grant Title" },
+      "docType": { "type": "string", "title": "Document Type" },
+      "agencyCode": { "type": "string", "title": "Agency Code" },
+      "agencyName": { "type": "string", "title": "Agency Name" },
+      "status": { "type": "string", "title": "Status" },
+      "openDate": { "type": ["string", "null"], "title": "Open Date (MM/DD/YYYY)" },
+      "openDateIso": { "type": ["string", "null"], "title": "Open Date (ISO)" },
+      "closeDate": { "type": ["string", "null"], "title": "Close Date (MM/DD/YYYY)" },
+      "closeDateIso": { "type": ["string", "null"], "title": "Close Date (ISO)" },
+      "cfdaList": { "type": "array", "items": { "type": "string" }, "title": "CFDA / Assistance Listing Numbers" },
+      "url": { "type": "string", "title": "Grants.gov URL" },
+      "source": { "type": "string", "title": "Data Source" },
+      "fetchedAt": { "type": "string", "title": "Fetched Timestamp (ISO)" }
+    }
+  },
+  "views": {
+    "overview": {
+      "title": "Public Grants Overview",
+      "transformation": {
+        "fields": ["opportunityId", "opportunityNumber", "title", "docType", "agencyCode", "status", "closeDateIso", "cfdaList", "url"]
+      },
+      "display": {
+        "component": "table",
+        "properties": {
+          "opportunityId": { "label": "ID", "format": "text" },
+          "opportunityNumber": { "label": "Number", "format": "text" },
+          "title": { "label": "Title", "format": "text" },
+          "docType": { "label": "Type", "format": "text" },
+          "agencyCode": { "label": "Agency", "format": "text" },
+          "status": { "label": "Status", "format": "text" },
+          "closeDateIso": { "label": "Close Date", "format": "text" },
+          "cfdaList": { "label": "CFDA / ALN", "format": "array" },
+          "url": { "label": "Link", "format": "link" }
+        }
+      }
+    }
+  }
+}

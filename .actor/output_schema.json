@@ -1,0 +1,13 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "Public Government Grants Output",
+  "description": "Clean, non-PII U.S. federal grant opportunities from Grants.gov.",
+  "properties": {
+    "items": {
+      "type": "string",
+      "title": "Extracted Public Grant Records",
+      "description": "Dataset items containing normalized Grants.gov opportunities.",
+      "template": "{{links.apiDefaultDatasetUrl}}/items"
+    }
+  }
+}

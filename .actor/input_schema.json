@@ -1,0 +1,76 @@
+{
+  "title": "Public Government Grants Feed Input",
+  "description": "Search and filter public U.S. federal grant opportunities from Grants.gov.",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "keyword": {
+      "title": "Search Keyword",
+      "type": "string",
+      "nullable": true,
+      "description": "Topic or keyword to filter public federal grant opportunities.",
+      "editor": "textfield",
+      "default": "technology",
+      "prefill": "technology"
+    },
+    "oppStatus": {
+      "title": "Opportunity Status",
+      "type": "string",
+      "description": "Filter by grant opportunity status.",
+      "editor": "select",
+      "enum": ["posted", "forecasted", "posted|forecasted", "closed", "archived"],
+      "enumTitles": [
+        "Posted (Open)",
+        "Forecasted",
+        "Posted + Forecasted (Active Pipeline)",
+        "Closed",
+        "Archived"
+      ],
+      "default": "posted",
+      "prefill": "posted"
+    },
+    "agencyCode": {
+      "title": "Agency Code (Optional)",
+      "type": "string",
+      "nullable": true,
+      "description": "Optional federal agency code (e.g. HHS, NSF, DOE). Leave blank for all agencies.",
+      "editor": "textfield",
+      "default": "",
+      "prefill": ""
+    },
+    "aln": {
+      "title": "CFDA / Assistance Listing Number (Optional)",
+      "type": "string",
+      "nullable": true,
+      "description": "Optional Assistance Listing / CFDA number (e.g. 81.135 or 47.070). Leave blank for all.",
+      "editor": "textfield",
+      "default": "",
+      "prefill": ""
+    },
+    "sortBy": {
+      "title": "Sort Order",
+      "type": "string",
+      "nullable": true,
+      "description": "Sort order for returned grant opportunities.",
+      "editor": "select",
+      "enum": ["", "openDate|desc", "closeDate|asc"],
+      "enumTitles": [
+        "Relevancy (Default)",
+        "Newest Posted First",
+        "Closing Soonest First"
+      ],
+      "default": "openDate|desc",
+      "prefill": "openDate|desc"
+    },
+    "maxItems": {
+      "title": "Max Items",
+      "type": "integer",
+      "description": "Maximum number of grant opportunities to return (1-500). Note: Free-plan trial runs on Apify return up to 25 items per run; paid plans unlock up to 500 items per run.",
+      "editor": "number",
+      "default": 25,
+      "prefill": 25,
+      "minimum": 1,
+      "maximum": 500
+    }
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "name": "gov-grants-mcp",
+  "version": "0.1.0",
+  "type": "module",
+  "license": "MIT",
+  "author": "KD Systems (adminkdsystems-oss)",
+  "homepage": "https://github.com/adminkdsystems-oss/gov-grants-mcp#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/adminkdsystems-oss/gov-grants-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/adminkdsystems-oss/gov-grants-mcp/issues"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "keywords": [
+    "apify",
+    "apify-actor",
+    "mcp",
+    "model-context-protocol",
+    "grants-gov",
+    "federal-grants",
+    "government-grants",
+    "govcon",
+    "public-procurement",
+    "cfda",
+    "assistance-listings",
+    "ai-agents"
+  ],
+  "description": "Public Government Grants & Procurement Feed (MCP-ready, Green-Zone public data).",
+  "scripts": {
+    "start": "node src/main.js",
+    "test": "node test/smoke.test.mjs"
+  },
+  "dependencies": {
+    "apify": "^3.2.0"
+  }
+}

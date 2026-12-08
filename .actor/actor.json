@@ -1,0 +1,18 @@
+{
+  "actorSpecification": 1,
+  "name": "gov-grants-mcp",
+  "title": "Public Government Grants & Procurement Feed (MCP)",
+  "description": "Search active and forecasted U.S. federal grants on Grants.gov by keyword, agency (NSF, HHS, DOE, DOD, NASA), CFDA/Assistance Listing Number, or deadline into clean non-PII JSON (MCP-ready).",
+  "version": "0.1",
+  "permissions": "LIMITED_PERMISSIONS",
+  "minMemoryMbytes": 128,
+  "defaultMemoryMbytes": 256,
+  "maxMemoryMbytes": 512,
+  "readme": "../README.md",
+  "dockerfile": "../Dockerfile",
+  "input": "./input_schema.json",
+  "output": "./output_schema.json",
+  "storages": {
+    "dataset": "./dataset_schema.json"
+  }
+}
